@@ -1,5 +1,3 @@
-package DSA;
-
 import java.util.Arrays;
 
 public class remove_duplicate_2 {

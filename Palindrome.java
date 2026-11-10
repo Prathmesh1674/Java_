@@ -1,4 +1,3 @@
-package DSA;
 
 class Palindrome {
   public boolean isPalindrome(int x) {
